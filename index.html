@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No Rails Derby: play free in your browser (official site)</title>
+<meta name="description" content="No Rails Derby is a free multiplayer car derby you play in your browser. Shove your friends off a narrow road in the sky. 11 maps, 5 game modes, no download.">
+<link rel="canonical" href="https://alihassan35504.github.io/no-rails-derby/">
+<link rel="icon" href="img/icon.png">
+<meta name="theme-color" content="#1d1a22">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="No Rails Derby">
+<meta property="og:title" content="No Rails Derby: play free in your browser">
+<meta property="og:description" content="One lane. No rails. Last car standing. A free multiplayer car derby, no download.">
+<meta property="og:url" content="https://alihassan35504.github.io/no-rails-derby/">
+<meta property="og:image" content="https://alihassan35504.github.io/no-rails-derby/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/russo-one.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","name":"No Rails Derby","url":"https://alihassan35504.github.io/no-rails-derby/"},
+{"@type":["VideoGame","WebApplication"],"name":"No Rails Derby","url":"https://alihassan35504.github.io/no-rails-derby/",
+"image":"https://alihassan35504.github.io/no-rails-derby/img/share.jpg",
+"description":"A free multiplayer car derby for the browser. Shove the other cars off a narrow road with no guard rails. 11 maps and 5 game modes, online with friends or against bots.",
+"genre":["Demolition derby","Racing","Action"],"playMode":["SinglePlayer","MultiPlayer"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":6},
+"gamePlatform":"Web browser","applicationCategory":"Game","operatingSystem":"Any with a web browser","inLanguage":"en",
+"author":{"@type":"Person","name":"Ali Hassan"},"publisher":{"@type":"Organization","name":"BKGames"},"copyrightHolder":{"@type":"Person","name":"Ali Hassan"},"copyrightYear":2026,"datePublished":"2026-12-23",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://playgama.com/game/2yvrleg7k2suyn"},
+"sameAs":["https://playgama.com/game/2yvrleg7k2suyn","https://playbkgames.itch.io/no-rails-derby","https://youtu.be/ROkwnZ7JGPs"]}
+]}
+</script>
+<style>
+@font-face{font-family:Russo;src:url(fonts/russo-one.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow-600.woff2) format("woff2");font-display:swap}
+:root{--ink:#1d1a22;--deep:#100e13;--paper:#fff9ec;--sand:#d9cfc0;--red:#e5392c;--gold:#ffc531;--mute:#a79d92;--kerb:repeating-linear-gradient(90deg,var(--red) 0 44px,var(--paper) 44px 88px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:600 1.125rem/1.55 Barlow,"Arial Narrow",Arial,sans-serif}
+img{max-width:100%;display:block}
+a{color:var(--gold)}
+h1,h2,h3{font-family:Russo,Impact,sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.hero{position:relative;min-height:min(94vh,820px);display:flex;align-items:center;isolation:isolate;overflow:hidden}
+.hero picture{position:absolute;inset:0 0 0 18%;z-index:-2}
+.hero picture img{width:100%;height:100%;object-fit:cover;object-position:0 50%}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--ink) 18%,rgba(29,26,34,.72) 34%,rgba(29,26,34,0) 58%)}
+.hero .wrap{padding-block:3rem}
+.logo{width:min(430px,82vw);height:auto;margin-left:-12px}
+.hero p{max-width:27rem;margin:1.2rem 0 1.8rem;font-size:1.3rem;line-height:1.4}
+.btn{display:inline-block;font-family:Russo,Impact,sans-serif;text-decoration:none;color:var(--ink);background:var(--paper);border:3px solid var(--deep);border-radius:9px;box-shadow:0 5px 0 var(--deep);padding:.72em 1.25em;transform:skewX(-8deg);transition:transform .12s,box-shadow .12s}
+.btn>span{display:inline-block;transform:skewX(8deg)}
+.btn.go{color:var(--paper);background:var(--red);font-size:1.6rem;padding:.72em 1.7em}
+.btn:hover{transform:skewX(-8deg) translateY(2px);box-shadow:0 3px 0 var(--deep)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.also{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.4rem}
+.kerb{height:14px;background:var(--kerb);border-block:3px solid var(--deep)}
+section{padding-block:clamp(3rem,7vw,5.5rem)}
+h2{font-size:clamp(1.8rem,4.4vw,2.7rem);margin-bottom:.5rem}
+.lead{max-width:38rem;margin:0 0 2rem;color:var(--sand)}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:1.4rem}
+figure{margin:0}
+.maps img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:3px solid var(--deep);border-radius:9px}
+figcaption{padding-top:.55rem;line-height:1.35;color:var(--sand)}
+figcaption b{display:block;font:400 1.2rem Russo,Impact,sans-serif;color:var(--paper)}
+.modes{background:var(--paper);color:var(--ink)}
+.modes .lead{color:#4a434f}
+dl{margin:0;display:grid;gap:0}
+dl div{display:grid;grid-template-columns:minmax(11rem,17rem) 1fr;gap:.2rem 1.5rem;padding:1rem 0;border-top:3px solid var(--ink)}
+dt{font:400 1.3rem/1.25 Russo,Impact,sans-serif;color:var(--red)}
+dd{margin:0;max-width:40rem}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.video{aspect-ratio:16/9;border:3px solid var(--deep);border-radius:9px;overflow:hidden;background:var(--deep)}
+.video iframe{width:100%;height:100%;border:0;display:block}
+.small{font-size:.98rem;color:var(--mute)}
+.keys{list-style:none;padding:0;margin:0 0 1.4rem}
+.keys li{display:flex;gap:.9rem;align-items:center;padding:.5rem 0;border-bottom:1px solid #4a434f}
+kbd{font:400 .95rem Russo,Impact,sans-serif;color:var(--ink);background:var(--paper);border-radius:6px;box-shadow:0 3px 0 var(--deep);padding:.28em .6em;white-space:nowrap;min-width:5.4rem;text-align:center}
+.end{text-align:center;background:var(--deep)}
+.end p{margin:.4rem auto 1.8rem;max-width:32rem;color:var(--sand)}
+footer{background:var(--deep);padding:0 0 3rem;text-align:center;color:var(--mute);font-size:1rem}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.6rem;margin-bottom:1rem}
+@media(max-width:760px){.hero{align-items:flex-end;min-height:88svh}.hero .wrap{padding-block:min(38svh,300px) 2rem}.hero picture{inset:0 0 auto 0;height:min(52svh,420px)}.hero picture img{object-position:37% 50%}.hero:after{inset:0 0 auto 0;height:min(52svh,420px);background:linear-gradient(0deg,var(--ink) 2%,rgba(29,26,34,.5) 30%,rgba(29,26,34,0) 55%)}.two,dl div{grid-template-columns:1fr}.btn.go{font-size:1.4rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/hero-960.jpg"><img src="img/hero.jpg" width="1920" height="799" alt="A yellow car tipping off the edge of a wooden road high in the sky, with a blue car behind it"></picture>
+  <div class="wrap">
+    <h1><img class="logo" src="img/logo.svg" width="600" height="236" alt="No Rails Derby"></h1>
+    <p>One lane. No rails. Last car standing. A free multiplayer car derby that runs in your browser.</p>
+    <a class="btn go" href="https://playgama.com/game/2yvrleg7k2suyn"><span>PLAY FREE</span></a>
+    <div class="also">
+      <a class="btn" href="https://playbkgames.itch.io/no-rails-derby"><span>PLAY OFFLINE, NO ADS</span></a>
+      <a class="btn" href="#trailer"><span>WATCH TRAILER</span></a>
+    </div>
+  </div>
+</header>
+<div class="kerb" role="presentation"></div>
+<main>
+<section>
+  <div class="wrap">
+    <h2>11 maps, all of them a long way down</h2>
+    <p class="lead">Every map is a tangle of narrow roads with nothing at the sides. Each one drives differently, and near the end of a round the road itself falls apart.</p>
+    <div class="maps">
+      <figure><img src="img/boardwalk.jpg" width="960" height="540" loading="lazy" alt="Blue van on a wooden boardwalk over the sea"><figcaption><b>Boardwalk</b>Touch the sea and you're out.</figcaption></figure>
+      <figure><img src="img/sky-maze.jpg" width="960" height="540" loading="lazy" alt="Blue coupe on wooden roads above the clouds"><figcaption><b>Sky Maze</b>Thin air: nitro refills twice as fast.</figcaption></figure>
+      <figure><img src="img/harbour-cranes.jpg" width="960" height="540" loading="lazy" alt="Three pickup trucks colliding under harbour cranes at sunset"><figcaption><b>Harbour Cranes</b>Steel decks, and one splash ends it.</figcaption></figure>
+      <figure><img src="img/neon-overpass.jpg" width="960" height="540" loading="lazy" alt="Sedan on a wet overpass between neon-lit towers at night"><figcaption><b>Neon Overpass</b>Rain on the asphalt, less grip.</figcaption></figure>
+      <figure><img src="img/frozen-peaks.jpg" width="960" height="540" loading="lazy" alt="Rally car on an icy bridge between snowy mountains"><figcaption><b>Frozen Peaks</b>Black ice: brake early.</figcaption></figure>
+      <figure><img src="img/volcano-core.jpg" width="960" height="540" loading="lazy" alt="Two sports cars fighting on a road above lava"><figcaption><b>Volcano Core</b>It erupts. Stay out of the red rings.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="modes">
+  <div class="wrap">
+    <h2>Five ways to win</h2>
+    <p class="lead">Play them online with up to six drivers, or on your own against bots.</p>
+    <dl>
+      <div><dt>Last Car Standing</dt><dd>Shove the others over the edge and be the last one on the road.</dd></div>
+      <div><dt>KO Rush</dt><dd>Fall off and you're back in seconds. Every car you knock out is a point.</dd></div>
+      <div><dt>Bomb Tag</dt><dd>Touch another car to pass the bomb on. Don't be holding it when it blows.</dd></div>
+      <div><dt>Crown Chase</dt><dd>Grab the crown and run. Anyone who touches you can steal it.</dd></div>
+      <div><dt>Red vs Blue</dt><dd>Three against three. Shove the other colour off and look after your own.</dd></div>
+    </dl>
+  </div>
+</section>
+<section id="trailer">
+  <div class="wrap two">
+    <div>
+      <h2>Trailer</h2>
+      <div class="video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/ROkwnZ7JGPs" title="No Rails Derby official cinematic trailer" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+      <p class="small">Filmed in the game's own engine at its highest quality. The browser version looks simpler, and the Windows Edition scenes show a project concept.</p>
+    </div>
+    <div>
+      <h2>Controls</h2>
+      <ul class="keys">
+        <li><kbd>W A S D</kbd>Drive, or use the arrow keys</li>
+        <li><kbd>SHIFT</kbd>Nitro</li>
+        <li><kbd>E</kbd>Hop</li>
+        <li><kbd>SPACE</kbd>Drift</li>
+        <li><kbd>Q</kbd>Brace for a hit</li>
+      </ul>
+      <p>On a phone, your left thumb steers and your right thumb works the pedals. It's best played sideways.</p>
+      <p>To play with friends, make a room on Playgama and send them the room code. There's live chat once you're in.</p>
+    </div>
+  </div>
+</section>
+<section class="end">
+  <div class="wrap">
+    <h2>Free, with nothing to install</h2>
+    <p>It runs in your browser on a computer or a phone. Chrome or Edge on a computer runs it smoothest.</p>
+    <a class="btn go" href="https://playgama.com/game/2yvrleg7k2suyn"><span>PLAY FREE</span></a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Links"><a href="https://playgama.com/game/2yvrleg7k2suyn">Playgama</a><a href="https://playbkgames.itch.io/no-rails-derby">itch.io</a><a href="https://www.youtube.com/channel/UCV_OG_UIuYUMEnDi30UncYA">YouTube</a></nav>
+    <div>Developed by Ali Hassan. &copy; 2026 Ali Hassan. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
